@@ -16,6 +16,7 @@ The essay + model live on Kaggle as a runnable notebook and dataset:
 ## Run
 
 ```bash
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python -m scripts.model              # results -> data/canonical_results.json
 python -m scripts.model --confirm    # ~7e9-agent confirmation (slow)
